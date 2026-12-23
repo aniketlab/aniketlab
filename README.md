@@ -1,92 +1,75 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img src="assets/hero-light.svg" alt="Aniket Sharma — Android Systems, Kernel & Desktop Engineer" width="100%" />
-  </picture>
+# Hi, I'm Aniket Sharma
 
-  <p>
-    <a href="https://aniketlab.github.io/DriverHub/"><b>Website</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/aniketlab/DriverHub"><b>DriverHub</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/aniketlab/BitChord-CarEdition"><b>BitChord</b></a> &nbsp;·&nbsp;
-    <a href="https://x.com/aniketIab"><b>X / Twitter</b></a> &nbsp;·&nbsp;
-    <a href="https://github.com/officialtechrom"><b>TechROM Lab</b></a>
-  </p>
-</div>
+**Android Developer & Systems Researcher** · India · [X (@aniketIab)](https://x.com/aniketIab)
+
+I build fast, clean Android applications with **Kotlin** and **Jetpack Compose**, and explore how Android behaves below the app layer — from kernel root frameworks and bootloader security to cross-platform USB, ADB, and media tooling.
 
 ---
 
-### Selected Builds
+### About Me
 
-<p align="center">
-  <a href="https://github.com/aniketlab/DriverHub">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/project-driverhub-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/project-driverhub-light.svg" />
-      <img src="assets/project-driverhub-light.svg" alt="DriverHub — Windows Android Driver, Mirror & Virtual Webcam Workbench" width="48.5%" />
-    </picture>
-  </a>&nbsp;<a href="https://github.com/aniketlab/BitChord-CarEdition">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/project-bitchord-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/project-bitchord-light.svg" />
-      <img src="assets/project-bitchord-light.svg" alt="BitChord CarEdition — Android Auto YouTube Music Client" width="48.5%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/aniketlab/POCO-M7-Plus-Jailbreak">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/project-poco-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/project-poco-light.svg" />
-      <img src="assets/project-poco-light.svg" alt="POCO M7 Plus — SM6375 Temporary Root & Security Research" width="48.5%" />
-    </picture>
-  </a>&nbsp;<a href="https://github.com/aniketlab/OmniKSU">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/project-omniksu-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/project-omniksu-light.svg" />
-      <img src="assets/project-omniksu-light.svg" alt="OmniKSU — Automated Non-GKI KernelSU-Next Builder" width="48.5%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <sub>
-    <b>More Builds:</b>
-    <a href="https://github.com/aniketlab/DisplayMac"><b>DisplayMac</b></a> (C · Swift · Kotlin low-latency macOS virtual display) &nbsp;·&nbsp;
-    <a href="https://github.com/aniketlab/vyn-player-android"><b>VynPlayer</b></a> (Kotlin · ExoPlayer offline Material 3 player) &nbsp;·&nbsp;
-    <a href="https://github.com/aniketlab/CMF-Phone-2-Pro-Root-Guide"><b>CMF Phone 2 Pro Root Guide</b></a> (KernelSU · Fenrir Play Integrity)
-  </sub>
-</p>
+- **Android App Development** — Designing smooth, offline-first interfaces with Jetpack Compose, Material 3, MediaStore, and clean MVVM architecture.
+- **Android Internals & Security** — Experimenting with KernelSU for non-GKI kernels, temporary root / bootloader research, runtime conditions, and system logs.
+- **Desktop & Device Tooling** — Building Windows and macOS utilities around ADB, Fastboot, USB drivers, low-latency screen mirroring, and virtual displays.
 
 ---
 
-### Live Telemetry
+### Skills & Tech Stack
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg" />
-    <img src="assets/telemetry-light.svg" alt="Aniket Sharma GitHub Contribution Rhythm & Language Breakdown" width="100%" />
-  </picture>
-</div>
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-24292f?style=flat-square&logo=kotlin&logoColor=A97BFF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-24292f?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-24292f?style=flat-square&logo=cplusplus&logoColor=659AD2" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=519ABA" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Swift-24292f?style=flat-square&logo=swift&logoColor=F05138" alt="Swift" />
+</p>
+
+**Android & UI**
+
+<p>
+  <img src="https://img.shields.io/badge/Android%20SDK-24292f?style=flat-square&logo=android&logoColor=3DDC84" alt="Android SDK" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-24292f?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Material%20Design%203-24292f?style=flat-square&logo=materialdesign&logoColor=E0E0E0" alt="Material Design 3" />
+  <img src="https://img.shields.io/badge/Gradle-24292f?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" />
+  <img src="https://img.shields.io/badge/SQLite-24292f?style=flat-square&logo=sqlite&logoColor=75B7D3" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Android%20Studio-24292f?style=flat-square&logo=androidstudio&logoColor=3DDC84" alt="Android Studio" />
+</p>
+
+<sub>Also experienced with: <b>MediaStore · ExoPlayer / Media3 · MVVM Architecture · Coroutines · Room · UI & Performance Profiling</b></sub>
+
+**Systems, Desktop & Tooling**
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-24292f?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Electron-24292f?style=flat-square&logo=electron&logoColor=9FEAF9" alt="Electron" />
+  <img src="https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FFmpeg-24292f?style=flat-square&logo=ffmpeg&logoColor=5CB85C" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/CMake-24292f?style=flat-square&logo=cmake&logoColor=60A5FA" alt="CMake" />
+  <img src="https://img.shields.io/badge/Shell%20%2F%20Bash-24292f?style=flat-square&logo=gnubash&logoColor=white" alt="Shell / Bash" />
+  <img src="https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-24292f?style=flat-square&logo=githubactions&logoColor=58A6FF" alt="GitHub Actions" />
+</p>
+
+<sub>Low-level workflows: <b>ADB & Fastboot · KernelSU · Custom ROMs · Reverse Engineering · Windows USB / INF Tooling · Log Analysis</b></sub>
 
 ---
 
-### Engineering Domains
+### Selected Projects
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-    <img src="assets/stack-light.svg" alt="Android, Windows Drivers, Desktop Media & Security Tooling Stack" width="100%" />
-  </picture>
-</div>
+- **[BitChord-CarEdition](https://github.com/aniketlab/BitChord-CarEdition)** (`Kotlin · C++`) — Ad-free YouTube Music client ported & tuned for Android car head units and tablets
+- **[vyn-player-android](https://github.com/aniketlab/vyn-player-android)** (`Kotlin · Compose`) — Offline Android music player built with Jetpack Compose, MVVM, and MediaStore caching
+- **[DriverHub](https://github.com/aniketlab/DriverHub)** (`Electron · TypeScript · C++`) — Windows Android USB driver installer, screen mirror, and ADB workbench
+- **[OmniKSU](https://github.com/aniketlab/OmniKSU)** (`Python · Kernel`) — Automated KernelSU-Next & BakaSU build system for non-GKI Android devices
+- **[POCO-M7-Plus-Jailbreak](https://github.com/aniketlab/POCO-M7-Plus-Jailbreak)** (`Security Research`) — Temporary root & kernel vulnerability research on Poco M7 Plus (`SM6375`)
+- **[DisplayMac](https://github.com/aniketlab/DisplayMac)** (`C · Swift · Kotlin`) — Low-latency wired & wireless macOS virtual display bridge for Android tablets
 
-<br />
+---
 
 <p align="center">
-  <sub>
-    Experimenting beyond standard app layers · Telemetry auto-synced daily via GitHub Actions
-  </sub>
+  <sub>Focused on real-device reliability, clean UI, and understanding systems beyond the surface.</sub>
 </p>
